@@ -1,6 +1,0 @@
-RAPPORT - Resultats_تصميم
-============================================================
-Total traités : 252
-Succès        : 247
-Erreurs       : 0
-Workers       : 4
