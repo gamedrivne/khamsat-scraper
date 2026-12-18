@@ -1,6 +1,6 @@
 # 📊 DASHBOARD — KHAMSAT SCRAPER
 
-> 🕐 Dernière mise à jour : **2026-12-18 01:32 UTC**
+> 🕐 Dernière mise à jour : **2026-12-18 07:13 UTC**
 
 ---
 
@@ -11,17 +11,17 @@
 | Job1 | Catégories principales | **12** catégories | ✅ |
 | Job2 | Sous-catégories | **330** sous-catégories | ✅ |
 | Job3 | Services | **69852** services | ✅ |
-| Job4 | Détails services | **5703/69852** (8.2%) | 🔄 EN COURS |
+| Job4 | Détails services | **6494/69852** (9.3%) | 🔄 EN COURS |
 
 ---
 
 ## 📈 PROGRESSION JOB4 — Détails services
 
 ```
-[█░░░░░░░░░░░░░░░░░░░] 8.2%
-Traités  : 5703 services
-Restants : 64149 services
-Temps est: ~35h 38min
+[█░░░░░░░░░░░░░░░░░░░] 9.3%
+Traités  : 6494 services
+Restants : 63358 services
+Temps est: ~35h 11min
 ```
 
 ---
@@ -40,7 +40,7 @@ Temps est: ~35h 38min
 | ذكاء_اصطناعي_وتعلم_الآلة | 1092 | 0 | `░░░░░░░░░░` 0% | ⏳ |
 | صوتيات | 1836 | 0 | `░░░░░░░░░░` 0% | ⏳ |
 | فيديو_وأنيميشن | 3163 | 0 | `░░░░░░░░░░` 0% | ⏳ |
-| كتابة_وترجمة | 12735 | 4904 | `███░░░░░░░` 39% | 🔄 |
+| كتابة_وترجمة | 12735 | 5695 | `████░░░░░░` 45% | 🔄 |
 | هندسة_وعمارة | 3154 | 0 | `░░░░░░░░░░` 0% | ⏳ |
 
 ---
@@ -48,7 +48,7 @@ Temps est: ~35h 38min
 ## 📊 STATISTIQUES FINALES
 
 - 📁 Fichiers de détails générés : **2**
-- 📝 Total lignes extraites       : **6052**
+- 📝 Total lignes extraites       : **6914**
 - 🗂️ Catégories traitées          : **12**
 - 📋 Sous-catégories              : **330**
 - 🔗 Services totaux              : **69852**
