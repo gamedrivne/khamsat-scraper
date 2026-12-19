@@ -1,0 +1,6 @@
+RAPPORT - Resultats_كتابة_وترجمة
+============================================================
+Total traités : 408
+Succès        : 393
+Erreurs       : 0
+Workers       : 4
