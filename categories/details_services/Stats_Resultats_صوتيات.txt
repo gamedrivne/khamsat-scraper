@@ -1,0 +1,6 @@
+RAPPORT - Resultats_صوتيات
+============================================================
+Total traités : 839
+Succès        : 615
+Erreurs       : 0
+Workers       : 4
