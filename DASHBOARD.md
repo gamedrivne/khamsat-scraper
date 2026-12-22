@@ -1,6 +1,6 @@
 # 📊 DASHBOARD — KHAMSAT SCRAPER
 
-> 🕐 Dernière mise à jour : **2026-12-22 07:55 UTC**
+> 🕐 Dernière mise à jour : **2026-12-22 13:36 UTC**
 
 ---
 
@@ -11,17 +11,17 @@
 | Job1 | Catégories principales | **12** catégories | ✅ |
 | Job2 | Sous-catégories | **330** sous-catégories | ✅ |
 | Job3 | Services | **69852** services | ✅ |
-| Job4 | Détails services | **19780/69852** (28.3%) | 🔄 EN COURS |
+| Job4 | Détails services | **20484/69852** (29.3%) | 🔄 EN COURS |
 
 ---
 
 ## 📈 PROGRESSION JOB4 — Détails services
 
 ```
-[█████░░░░░░░░░░░░░░░] 28.3%
-Traités  : 19780 services
-Restants : 50072 services
-Temps est: ~27h 49min
+[█████░░░░░░░░░░░░░░░] 29.3%
+Traités  : 20484 services
+Restants : 49368 services
+Temps est: ~27h 25min
 ```
 
 ---
@@ -33,10 +33,10 @@ Temps est: ~27h 49min
 | أسلوب_حياة | 612 | 589 | `█████████░` 96% | 🔄 |
 | أعمال | 5258 | 0 | `░░░░░░░░░░` 0% | ⏳ |
 | برمجة_وتطوير | 12947 | 0 | `░░░░░░░░░░` 0% | ⏳ |
-| بيانات | 4922 | 4114 | `████████░░` 84% | 🔄 |
+| بيانات | 4922 | 4618 | `█████████░` 94% | 🔄 |
 | تسويق_رقمي | 5877 | 0 | `░░░░░░░░░░` 0% | ⏳ |
 | تصميم | 16828 | 0 | `░░░░░░░░░░` 0% | ⏳ |
-| تعليم_عن_بعد | 1428 | 0 | `░░░░░░░░░░` 0% | ⏳ |
+| تعليم_عن_بعد | 1428 | 200 | `█░░░░░░░░░` 14% | 🔄 |
 | ذكاء_اصطناعي_وتعلم_الآلة | 1092 | 795 | `███████░░░` 73% | 🔄 |
 | صوتيات | 1836 | 1060 | `█████░░░░░` 58% | 🔄 |
 | فيديو_وأنيميشن | 3163 | 3080 | `█████████░` 97% | 🔄 |
@@ -47,8 +47,8 @@ Temps est: ~27h 49min
 
 ## 📊 STATISTIQUES FINALES
 
-- 📁 Fichiers de détails générés : **6**
-- 📝 Total lignes extraites       : **21340**
+- 📁 Fichiers de détails générés : **7**
+- 📝 Total lignes extraites       : **22184**
 - 🗂️ Catégories traitées          : **12**
 - 📋 Sous-catégories              : **330**
 - 🔗 Services totaux              : **69852**
