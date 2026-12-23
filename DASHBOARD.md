@@ -1,6 +1,6 @@
 # 📊 DASHBOARD — KHAMSAT SCRAPER
 
-> 🕐 Dernière mise à jour : **2026-12-22 19:18 UTC**
+> 🕐 Dernière mise à jour : **2026-12-23 00:59 UTC**
 
 ---
 
@@ -11,17 +11,17 @@
 | Job1 | Catégories principales | **12** catégories | ✅ |
 | Job2 | Sous-catégories | **330** sous-catégories | ✅ |
 | Job3 | Services | **69852** services | ✅ |
-| Job4 | Détails services | **21302/69852** (30.5%) | 🔄 EN COURS |
+| Job4 | Détails services | **22103/69852** (31.6%) | 🔄 EN COURS |
 
 ---
 
 ## 📈 PROGRESSION JOB4 — Détails services
 
 ```
-[██████░░░░░░░░░░░░░░] 30.5%
-Traités  : 21302 services
-Restants : 48550 services
-Temps est: ~26h 58min
+[██████░░░░░░░░░░░░░░] 31.6%
+Traités  : 22103 services
+Restants : 47749 services
+Temps est: ~26h 31min
 ```
 
 ---
@@ -35,7 +35,7 @@ Temps est: ~26h 58min
 | برمجة_وتطوير | 12947 | 0 | `░░░░░░░░░░` 0% | ⏳ |
 | بيانات | 4922 | 4618 | `█████████░` 94% | 🔄 |
 | تسويق_رقمي | 5877 | 0 | `░░░░░░░░░░` 0% | ⏳ |
-| تصميم | 16828 | 551 | `░░░░░░░░░░` 3% | 🔄 |
+| تصميم | 16828 | 1352 | `░░░░░░░░░░` 8% | 🔄 |
 | تعليم_عن_بعد | 1428 | 200 | `█░░░░░░░░░` 14% | 🔄 |
 | ذكاء_اصطناعي_وتعلم_الآلة | 1092 | 1062 | `█████████░` 97% | 🔄 |
 | صوتيات | 1836 | 1060 | `█████░░░░░` 58% | 🔄 |
@@ -48,7 +48,7 @@ Temps est: ~26h 58min
 ## 📊 STATISTIQUES FINALES
 
 - 📁 Fichiers de détails générés : **8**
-- 📝 Total lignes extraites       : **23036**
+- 📝 Total lignes extraites       : **23901**
 - 🗂️ Catégories traitées          : **12**
 - 📋 Sous-catégories              : **330**
 - 🔗 Services totaux              : **69852**
