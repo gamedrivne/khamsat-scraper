@@ -1,0 +1,6 @@
+RAPPORT - Resultats_تعليم_عن_بعد
+============================================================
+Total traités : 425
+Succès        : 424
+Erreurs       : 0
+Workers       : 4
