@@ -1,0 +1,6 @@
+RAPPORT - Resultats_أعمال
+============================================================
+Total traités : 788
+Succès        : 747
+Erreurs       : 0
+Workers       : 4
