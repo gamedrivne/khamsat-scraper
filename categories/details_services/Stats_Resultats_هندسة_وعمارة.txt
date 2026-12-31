@@ -1,0 +1,6 @@
+RAPPORT - Resultats_هندسة_وعمارة
+============================================================
+Total traités : 46
+Succès        : 46
+Erreurs       : 0
+Workers       : 4
